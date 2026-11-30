@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frequently Asked Questions - CIS 232 Robot Olympics</title>
+    <title>Information - CIS 232 Robot Olympics</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <link rel="stylesheet" href="fonts.css">
 </head>
@@ -20,7 +20,7 @@
                     <a class="nav-link text-white" href="./">Home</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link text-white disabled bg-info text-white rounded" href="#">FAQ</a>
+                    <a class="nav-link text-white disabled bg-info text-white rounded" href="#">Information</a>
                 </li>
                 <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -38,45 +38,60 @@
         </div>
     </nav>
 
-    <div style="background-image: url(https://placehold.co/1496x500); height: 50vh;">
-        <div class="container text-white" style="filter:blur(0px);">
-            <h1 class="display-1 d-flex align-items-center" style="font-family: 'Poppins', sans-serif; transform: translateY(50px)">Frequently Asked Questions</h1>
+    <div style="background-image: url(media/banner_1.png); background-size:cover; height: 50vh;">
+        <div class="container text-white" style="filter:blur(0px) drop-shadow(0 0 2rem black)">
+            <h1 class="display-1 d-flex align-items-center" style="font-family: 'Poppins', sans-serif; transform: translateY(50px)">Information</h1>
         </div>
     </div>
 
 
     <div class="m-5 p-3" style="font-family: 'Poppins', sans-serif;">
-        <h1>Section</h1>
+        <h1>Frequently Asked Questions: From Participants</h1>
         <section class="m-3 p-2" style="font-family: 'Lato', sans-serif;">
-            <h2>Question</h2>
-            <h3>Response</h3>
-            <br>
-            <h2>Question</h2>
-            <h3>Response</h3>
-        </section>
-        <h1>Section</h1>
-        <section class="m-3 p-2" style="font-family: 'Lato', sans-serif;">
-            <h2>Question</h2>
-            <h3>Response</h3>
-            <br>
-            <h2>Question</h2>
-            <h3>Response</h3>
-            <br>
-            <h2>Question</h2>
-            <h3>Response</h3>
-        </section>
-        <h1>Section</h1>
-        <section class="m-3 p-2" style="font-family: 'Lato', sans-serif;">
-            <h2>Question</h2>
-            <h3>Response</h3>
-        </section>
-        <h1>Section</h1>
-        <section class="m-3 p-2" style="font-family: 'Lato', sans-serif;">
-            <h2>Question</h2>
-            <h3>Response</h3>
-            <br>
-            <h2>Question</h2>
-            <h3>Response</h3>
+            <div class="accordion" id="accordion" style="font-family: 'Poppins', sans-serif">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#-collapseOne" aria-expanded="false" aria-controls="-collapseOne">
+                        <h2>How do the events affect my grade?</h2>
+                    </button>
+                    </h2>
+                    <div id="-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordion">
+                    <div class="accordion-body"><h3>Participating in an event will earn you full points, regardless of if you win or not. However, winning (1st or 2nd place) will give you extra credit on that event's assignment on Canvas!</h3></div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#-collapseThree" aria-expanded="false" aria-controls="-collapseOne">
+                        <h2>How do teams work?</h2>
+                    </button>
+                    </h2>
+                    <div id="-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordion">
+                    <div class="accordion-body"><h3>You will (or have been) placed in a team of around 3-4 people. 
+                        Because there are two events per week, your team will be split in two and each half will handle one of that weeks' events. 
+                        For example, in the first week of the project, one half of your team will handle the Color Sort event and the other half will handle the Sumo Bot event.</h3></div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#-collapseFour" aria-expanded="false" aria-controls="-collapseOne">
+                        <h2>How many tries do we get at each event?</h2>
+                    </button>
+                    </h2>
+                    <div id="-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordion">
+                    <div class="accordion-body"><h3>For most events (with the exception of Sumo Bot), you will get a total of three tries each. Once you complete your third try, your highest score/time will determine your placement. Typically, however, you will have to wait until all other teams have completed their first try to make another attempt.</h3></div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#-collapseTwo" aria-expanded="false" aria-controls="-collapseOne">
+                        <h2>When will the events be?</h2>
+                    </button>
+                    </h2>
+                    <div id="-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordion">
+                    <div class="accordion-body"><h3>Specific dates for the events will not be posted until around 1 week after the first official announcement of the project. However, you will have around 2 weeks for 2 events: one to prepare, and one to partake. Depending on how long each event takes, you may get an extra week to participate.</h3></div>
+                    </div>
+                </div>
+        </div>
         </section>
     </div>
 
