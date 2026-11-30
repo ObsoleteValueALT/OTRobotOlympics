@@ -20,7 +20,7 @@
                     <a class="nav-link text-white" href="../">Home</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link text-white" href="../FAQ">FAQ</a>
+                    <a class="nav-link text-white" href="../FAQ">Information</a>
                 </li>
                 <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -50,25 +50,13 @@
         </div>
         <div class="carousel-inner">
             <div class="carousel-item active">
-            <img src="https://placehold.co/1200x600" class="d-block w-100" alt="Placeholder">
-            <div class="carousel-caption d-none d-md-block">
-                <h5>Image 1</h5>
-                <p>Description</p>
-            </div>
+                <img src="../media/colorsort.png" class="d-block w-100" style="object-fit: cover" width="1200" height="600" alt="Placeholder">
             </div>
             <div class="carousel-item">
-            <img src="https://placehold.co/1200x600" class="d-block w-100" alt="Placeholder">
-            <div class="carousel-caption d-none d-md-block">
-                <h5>Image 2</h5>
-                <p>Description</p>
-            </div>
+                <img src="../media/colorsort_2.png" style="object-fit: cover" width="1200" height="600" class="d-block w-100" alt="Placeholder">
             </div>
             <div class="carousel-item">
-            <img src="https://placehold.co/1200x600" class="d-block w-100" alt="Placeholder">
-            <div class="carousel-caption d-none d-md-block">
-                <h5>Image 3</h5>
-                <p>Description</p>
-            </div>
+                <img src="https://placehold.co/1200x600" style="object-fit: cover" width="1200" height="600"class="d-block w-100" alt="Placeholder">
             </div>
         </div>
         <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
@@ -102,8 +90,8 @@
                 </li>
                 <li>Points are deducted for:
                     <ul>
-                        <li> Incorrectly sorted object: -5 points</li>
-                        <li>manual intervention (pick up the robot and reset): -2 points</li>
+                        <li>Incorrectly sorted object: -5 points</li>
+                        <li>Manual intervention (pick up the robot and reset): -2 points</li>
                     </ul>
                 </li>
                 <li>The highest total score wins.</li>
@@ -117,31 +105,42 @@
             <div class="accordion-item">
                 <h2 class="accordion-header">
                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#-collapseOne" aria-expanded="false" aria-controls="-collapseOne">
-                    Event-Specific Question
+                    What counts as "in the box"?
                 </button>
                 </h2>
                 <div id="-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordion">
-                <div class="accordion-body">Event-Specific Answer</div>
+                <div class="accordion-body">As long as a block is not touching the line and is within the boundry, it is considered within the box. However, if the block is pushed outside of the box somehow (such as by the robot or the other blocks), it will count as outside!</div>
                 </div>
             </div>
             <div class="accordion-item">
                 <h2 class="accordion-header">
                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#-collapseTwo" aria-expanded="false" aria-controls="-collapseTwo">
-                    Event-Specific Question
+                    What does the track look like?
                 </button>
                 </h2>
                 <div id="-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordion">
-                <div class="accordion-body">Event-Specific Answer</div>
+                <div class="accordion-body">Here is an image of what the track is supposed to look like:
+                    <img src="../media/course_colorsort_2.png" width="900" height="1200"alt="An image of the course. There are three lines with three colors: yellow, blue, and red from left to right.">
+                </div>
                 </div>
             </div>
             <div class="accordion-item">
                 <h2 class="accordion-header">
                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#-collapseThree" aria-expanded="false" aria-controls="-collapseThree">
-                    Event-Specific Question
+                    What happens if the bot goes off track?
                 </button>
                 </h2>
                 <div id="-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordion">
-                <div class="accordion-body">Event-Specific Answer</div>
+                <div class="accordion-body">If your robot diverts from the color sorting course, that's alright! Your team can decide whether you want to place the bot back on course (which will result in a 2-point deduction) or to see if the bot will correct itself.</div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#-collapseThree" aria-expanded="false" aria-controls="-collapseThree">
+                    How are blocks given out during the event?
+                </button>
+                </h2>
+                <div id="-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordion">
+                <div class="accordion-body">Blocks will be placed one at a time, directly in front of your robot's color sensor(s). If needed, you can specify a specific location you would like the blocks to be placed relative to your robot's location at the start of the course.</div>
             </div>
         </div>
     </div>
